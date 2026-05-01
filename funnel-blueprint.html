@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Sandeep · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Sandeep Gupta by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Sandeep">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @wealthysandeep by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Sandeep · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Sandeep Gupta</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @wealthysandeep IG (23K) - reels, posts, DM trigger ──┐
+├── TEDx audience - search, referral, YouTube ─────────────┤
+├── &quot;DM Money&quot; existing trigger (preserved, redirected) ────┤
+└── Cold email / word of mouth (Phase 3+) ────────────────┘
+                             ↓
+                   BIO LINK / LINKTREE
+                             ↓
+             WEALTH READINESS SCORECARD
+             (Typeform or ScoreApp · 6q · 3 min)
+             Captures email + segments by stage
+                             ↓
+              ┌──────────────┼──────────────┐
+              ↓              ↓              ↓
+          Stage 1         Stage 2        Stage 3
+        (Just Starting)  (Building)     (Scaling)
+              ↓              ↓              ↓
+       COURSE ENTRY    COURSE + COHORT  COHORT WAITLIST
+       (automated flow) SEQUENCE        (direct invite)
+              ↓              ↓              ↓
+        COURSE PURCHASE   COURSE         WEALTH
+        (existing DM      PURCHASE +    ACCELERATOR
+         offer, now        COHORT        COHORT
+         automated)        WAITLIST
+              ↓
+         EMAIL NURTURE (10-day)
+              ↓
+         COHORT INVITE (Stage 2-3 only)
+              ↓
+         WEALTH ACCELERATOR COHORT
+         (6 weeks, live, quarterly opens)
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wealth Readiness Scorecard</td>
+<td>1</td>
+<td>AG1</td>
+<td>Typeform or ScoreApp</td>
+</tr>
+<tr>
+<td>Scorecard result page + email capture</td>
+<td>1</td>
+<td>AG1</td>
+<td>Typeform / ConvertKit</td>
+</tr>
+<tr>
+<td>Course purchase automation (replaces manual DM)</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + ConvertKit or GHL</td>
+</tr>
+<tr>
+<td>Bio link update - single scorecard link</td>
+<td>1</td>
+<td>AG1</td>
+<td>Linktree Pro or Beacons</td>
+</tr>
+<tr>
+<td>10-day email welcome sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>ConvertKit or Kit</td>
+</tr>
+<tr>
+<td>Stage-segmented nurture (Stage 1/2/3 paths)</td>
+<td>2</td>
+<td>AG1</td>
+<td>ConvertKit</td>
+</tr>
+<tr>
+<td>Wealth Accelerator cohort landing page</td>
+<td>2</td>
+<td>AG1</td>
+<td>Webflow or custom HTML</td>
+</tr>
+<tr>
+<td>Cohort application form</td>
+<td>2</td>
+<td>AG1</td>
+<td>Typeform</td>
+</tr>
+<tr>
+<td>Content calendar with scorecard CTAs</td>
+<td>3</td>
+<td>AG1 + Sandeep</td>
+<td>Notion</td>
+</tr>
+<tr>
+<td>Monthly broadcast emails</td>
+<td>3</td>
+<td>AG1</td>
+<td>ConvertKit</td>
+</tr>
+<tr>
+<td>Paid traffic - Meta (Phase 4)</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended)</h2>
+<ul>
+<li><strong>Course delivery:</strong> move from DM to Teachable or Kajabi (automated enrolment on purchase)</li>
+<li><strong>Scorecard / Quiz:</strong> Typeform (fast) or ScoreApp (segmentation + scoring preferred)</li>
+<li><strong>Email:</strong> ConvertKit / Kit (clean for creator-led sequences)</li>
+<li><strong>Payment:</strong> Stripe (international-compatible, India UPI support via Stripe India or Razorpay)</li>
+<li><strong>Landing pages:</strong> custom HTML (fast, hosted on GitHub Pages or Vercel) or Kajabi</li>
+<li><strong>Bio link router:</strong> Linktree Pro or Beacons</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel (Phase 4 prep)</li>
+<li><strong>Community (cohort):</strong> Skool or Circle (low-overhead moderation)</li>
+<li><strong>Scheduling:</strong> Calendly (cohort calls)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Scorecard → Email: Typeform/ScoreApp triggers ConvertKit on completion with stage tag (Stage 1 / Stage 2 / Stage 3)</li>
+<li>ConvertKit → Course: stage-specific email sequence triggers course purchase link at T+3 days (Stage 1) or T+7 days (Stage 2)</li>
+<li>Stage 2-3 → Cohort waitlist: ConvertKit tags "cohort-ready" and triggers cohort-specific sequence at T+7 days</li>
+<li>Course purchase → Onboarding: Stripe webhook triggers Kajabi/Teachable enrolment automatically</li>
+<li>All surfaces → GA4 + Meta Pixel via GTM (Phase 4 prep)</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Sandeep:</strong> existing reels content, course curriculum, live cohort calls, final approval on copy voice</li>
+<li><strong>AG1 (Andrei):</strong> scorecard build, email sequences, landing page, automation setup, tech integrations, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>DM conversion drop on redirect:</strong> keep the DM "Money" trigger active as a parallel entry pointing to the scorecard URL, not removing it</li>
+<li><strong>Razorpay / India payment friction:</strong> test Stripe India + Razorpay fallback before launch</li>
+<li><strong>Cohort fill rate (first cohort):</strong> cap at 15 students for cohort 1; lower the bar for social proof, then raise the price for cohort 2</li>
+<li><strong>Scorecard over-segmentation:</strong> start with 3 stages only; expand after 500 completions confirm stage distribution</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1: Scorecard live, 200+ completions in first 30 days, bio link updated</li>
+<li>Phase 2: 500+ email subscribers, 10-day sequence active, first course sales automated</li>
+<li>Phase 3: 1,000+ subscribers, first cohort waitlist building</li>
+<li>Phase 4: Paid traffic live, CPL under target for India market</li>
+<li>Year-1 floor: full course + cohort revenue model replacing manual DM-only delivery</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-04-30 &middot; Built for @wealthysandeep</div>
+  </footer>
+</article>
+
+</body>
+</html>
